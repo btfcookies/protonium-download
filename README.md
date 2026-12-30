@@ -16,13 +16,17 @@ one-time approval macOS asks for because Protonium is not notarized by Apple.
 ## Updates
 
 Protonium asks GitHub for the latest version number when it opens and every six
-hours. When there is a newer one, a **New version** button opens the download page.
-Install it the same way, replacing the app in Applications.
+hours. When there is a newer one, click **New version**: Protonium downloads it,
+checks it, and reopens on the new version. The permissions you gave it are kept.
+
+Coming from version 1.0.2 or older, the button still opens the download page: install
+that one by hand, replacing the app in Applications. macOS may ask for permissions
+once more. After that, updates are one click.
 
 ## Privacy
 
-Protonium has no analytics and no account. The version check above is the only
-request it makes on its own. Claude Code and Oh My Pi, which you install separately,
+Protonium has no analytics and no account. The version check above, and the
+download when you click it, are the only requests it makes on its own. Claude Code and Oh My Pi, which you install separately,
 talk to their model providers under your accounts.
 
 An independent project, not affiliated with Anthropic.
